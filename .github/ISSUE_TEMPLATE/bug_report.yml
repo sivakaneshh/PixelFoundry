@@ -1,0 +1,38 @@
+name: Bug report
+description: Report a reproducible problem with PixelFoundry.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Do not attach private photos, personal information, or images containing sensitive metadata.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the issue and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Add a sample image\n2. Choose an output format\n3. Convert"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: For example, Chrome 130 on Windows 11
+    validations:
+      required: true
+  - type: input
+    id: format
+    attributes:
+      label: Image format
+      description: Optional. Use a synthetic or non-sensitive example.
+      placeholder: HEIC to JPEG
+    validations:
+      required: false
