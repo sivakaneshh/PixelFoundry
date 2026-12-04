@@ -20,21 +20,72 @@ Private, client-side image conversion and optimization. PixelFoundry processes i
 
 Folder selection, direct folder saving, and live folder watch depend on the browser's File System Access API. AVIF encoding and WebGPU also vary by browser/device. The app detects AVIF encoding support; use WebP or JPEG if it is unavailable.
 
-## Run locally
+## Get started
+
+These steps download PixelFoundry to your computer and run it locally. You do not need to upload your images or set up a server.
+
+### 1. Install the prerequisites
+
+- Install [Git](https://git-scm.com/downloads) so you can download the project.
+- Install [Node.js](https://nodejs.org/en/download), version 20.19 or newer in the 20.x line, or 22.12 or newer in the 22.x line. npm is included with Node.js.
+- Use a modern browser such as Chrome, Edge, or Firefox.
+
+To check that Git, Node.js, and npm are installed, open a terminal (PowerShell on Windows, or Terminal on macOS/Linux) and run:
+
+```sh
+git --version
+node --version
+npm --version
+```
+
+If a command is not recognized, install or reinstall the corresponding prerequisite, then close and reopen the terminal.
+
+### 2. Clone the project
+
+In the terminal, go to the folder where you want to keep the project, then run:
+
+```sh
+git clone https://github.com/sivakaneshh/PixelFoundry.git
+cd PixelFoundry
+```
+
+If GitHub asks you to sign in or says you do not have access, make sure you are signed in with an account that can access this repository.
+
+### 3. Install project dependencies
+
+Run this from inside the `PixelFoundry` folder:
 
 ```sh
 npm install
+```
+
+npm downloads the libraries PixelFoundry needs into a local `node_modules` folder. You only need to do this the first time, or after project dependencies change.
+
+### 4. Start PixelFoundry
+
+```sh
 npm run dev
 ```
 
-Create and preview a production build:
+Keep the terminal open while using the app. Vite prints a local address, usually `http://localhost:5173/`; open that address in your browser. To stop the development server, focus the terminal and press `Ctrl+C`.
+
+The development server is for local use. Browser features such as service workers and folder access require `localhost` or HTTPS.
+
+## Production build
+
+To check and build the project for deployment:
 
 ```sh
 npm run build
+```
+
+The production files are written to `dist/`. To preview that build on your computer:
+
+```sh
 npm run preview
 ```
 
-The production files are written to `dist/`. Deploy that directory to any static HTTPS host. There is no application backend or image-upload endpoint.
+Open the local address printed in the terminal. To publish the app, deploy the contents of `dist/` to a static HTTPS host. There is no application backend or image-upload endpoint.
 
 ## Privacy and external assets
 
